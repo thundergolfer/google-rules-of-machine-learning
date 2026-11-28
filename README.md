@@ -13,7 +13,7 @@ You can find the overview for this guide in [overview.md](/overview.md).
 1. [Before Machine Learning](#before-machine-learning)
 2. [ML Phase 1: Your First Pipeline](#your-first-pipeline)
 3. [ML Phase 2: Feature Engineering](#feature-engineering)
-4. [ML Phase 3: Slow Growth, Optimation Refinement, and Complex Models](#slow-growth-and-optimization-and-complex-models)
+4. [ML Phase 3: Slow Growth, Optimization Refinement, and Complex Models](#slow-growth-and-optimization-and-complex-models)
 5. [Related Work](/related_work.md)
 6. [Acknowledgements & Appendix](/acknowledgements_and_appendix.md)
 
@@ -188,7 +188,7 @@ inspecting the production system, this deviation could reveal a problem.
 
 For example, in linear, logistic, or Poisson regression, **there are subsets of the data where the average predicted expectation equals the average label (1­moment calibrated, or just calibrated)<sup>3</sup>**. If you have a feature which is either 1 or 0 for each example, then the set of examples where that feature is 1 is calibrated. Also, if you have a feature that is 1 for every example, then the set of all examples is calibrated.
 
-With simple models, it is easier to deal with feedback loops (see Rule **#36&**). Often, we use these probabilistic predictions to make a decision: e.g. rank posts in decreasing expected value (i.e. probability of click/download/etc.). However, remember when it comes time to choose which model to use, the decision matters more than the likelihood of the data given the model (see Rule **#27**).
+With simple models, it is easier to deal with feedback loops (see Rule **#36**). Often, we use these probabilistic predictions to make a decision: e.g. rank posts in decreasing expected value (i.e. probability of click/download/etc.). However, remember when it comes time to choose which model to use, the decision matters more than the likelihood of the data given the model (see Rule **#27**).
 
 #### Rule 15 - Separate Spam Filtering and Quality Ranking in a Policy Layer.
 
@@ -282,7 +282,7 @@ This is perhaps the easiest way for a team to get bogged down. While there are a
 If you really want to have user feedback, **use user experience methodologies**. Create user personas (one description is in Bill Buxton’s [~~Designing~~ *Sketching User Experiences*](https://www.amazon.com/Sketching-User-Experiences-Interactive-Technologies/dp/0123740371)) early in a process and
 do usability testing (one description is in Steve Krug’s [*Don’t Make Me Think*](https://www.amazon.com/Dont-Make-Me-Think-Usability/dp/0321344758)) later. User personas involve creating a hypothetical user. For instance, if your team is all male, it might help to design a 35­-year old female user persona (complete with user features), and look at the results it generates rather than 10 results for 25­-40 year old males. Bringing in actual people to watch their reaction to your site (locally or remotely) in usability testing can also get you a fresh perspective.
 
-<sup>[Google Research Blog - How to measure translation quality in your user interfaces](https://research.googleblog.com/2015/10/how-to-measure-translation-quality-in.html?m=1)
+<sup>[Google Research Blog - How to measure translation quality in your user interfaces](https://research.googleblog.com/2015/10/how-to-measure-translation-quality-in.html?m=1)</sup>
 
 #### Rule 24 - Measure the delta between models
 
@@ -455,7 +455,7 @@ The problem is that the ordinary tends to be hard to beat.
 
 Note that if your system is measuring clicks, time spent, watches, +1s, reshares, et cetera, you are measuring the popularity of the content. Teams sometimes try to learn a personal model with diversity. To personalize, they add features that would allow the system to personalize (some features representing the user’s interest) or diversify (features indicating if this document has any features in common with other documents returned, such as author or content), and find that those features get less weight (or sometimes a different sign) than they expect. This doesn’t mean that diversity, personalization, or relevance aren’t valuable.\* As pointed out in the previous rule, you can do post-­processing to increase diversity or relevance. If you see longer term objectives increase, then you can declare that diversity/relevance is valuable, aside from popularity. You can then either continue to use your post­-processing, or directly modify the objective based upon diversity or relevance.
 
-<sup>[Google Research Blog - App Discovery With Google Play](https://research.googleblog.com/2016/12/app-discovery-with-google-play-part-2.html?m=1)
+<sup>[Google Research Blog - App Discovery With Google Play](https://research.googleblog.com/2016/12/app-discovery-with-google-play-part-2.html?m=1)</sup>
 
 #### Rule 43 - Your friends tend to be the same across different products. Your interests tend not to be.
 
